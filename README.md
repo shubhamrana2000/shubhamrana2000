@@ -24,6 +24,6 @@ I'm looking for an SDE-1 backend or full-stack role in Delhi NCR or remote.
 📫 shubhamrana06@outlook.com · [LinkedIn](https://www.linkedin.com/in/shubham-rana-46a02315b/)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubhamrana2000/shubhamrana2000/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/shubhamrana2000/shubhamrana2000/output/github-snake.svg" alt="Contribution snake" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubhamrana2000/shubhamrana2000/output/github-snake-dark.svg?v=2" />
+  <img src="https://raw.githubusercontent.com/shubhamrana2000/shubhamrana2000/output/github-snake.svg?v=2" alt="Contribution snake" />
 </picture>
