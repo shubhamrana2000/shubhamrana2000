@@ -1,31 +1,29 @@
-<p align="center">
-  <img src="header.svg" width="100%" alt="Shubham Rana – Backend & Full Stack Developer" />
-</p>
+## Hi, I'm Shubham
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/shubham-rana-46a02315b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:shubhamrana06@outlook.com"><img src="https://img.shields.io/badge/Email-shubhamrana06@outlook.com-0E1A36?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
-  <a href="https://www.bholetravels.com"><img src="https://img.shields.io/badge/Live-bholetravels.com-2EE6A8?style=for-the-badge&logoColor=0A1022" alt="Bhole Travels" /></a>
-</p>
+I'm a backend developer in New Delhi. During the day I work at Clifford Chance, where I maintain internal Node.js/Express APIs, write a lot of SQL Server (stored procedures, SSIS jobs) and handle L3 production issues.
 
-<img src="now.svg" width="100%" alt="What I'm working on now" />
+In my own time I build small products and run them myself: my own servers, free tiers where I can, and as few paid services as possible. I like knowing exactly how something is wired, from the database to the deploy script.
 
-## ⚡ Tech stack
+### What I'm building
 
-<img src="stack.svg" width="100%" alt="Tech stack" />
+- **A travel booking platform.** The live version is a Ruby on Rails app. I'm rewriting it in Fastify + TypeScript with PostgreSQL, MongoDB and Valkey, adding Razorpay/UPI payments and an admin panel the office team can use without calling me. The new version runs on a staging box and goes live soon.
+- **A real-time video and text chat app.** Rust (Axum) on the backend, WebRTC with my own STUN/TURN server, and Valkey for the matchmaking queue. It all runs on a single 1 vCPU server, which keeps me careful about performance.
+- **A small self-hosted file drive** for a handful of people: Rust, SQLite and React on Oracle's free tier.
 
-## 🚀 Things I've built and run
+These run in production, so the code is in private repos. Happy to walk through any of it.
 
-<p align="center">
-  <a href="https://www.bholetravels.com"><img src="project-bholetravels.svg" width="49%" alt="Bhole Travels" /></a>
-  <a href="https://meetstranger.bholetravels.com"><img src="project-meetstranger.svg" width="49%" alt="MeetStranger" /></a>
-</p>
+### Tools I use most
 
-## 🐍 Contribution activity
+[![Tools](https://skillicons.dev/icons?i=nodejs,ts,express,rails,rust,react,nextjs,postgres,mongodb,redis,docker,jenkins,githubactions,nginx,linux)](https://skillicons.dev)
+
+Plus Fastify, Prisma and SQL Server. Learning Kafka, Kubernetes and FastAPI right now.
+
+### Say hi
+
+I'm looking for an SDE-1 backend or full-stack role in Delhi NCR or remote.
+📫 shubhamrana06@outlook.com · [LinkedIn](https://www.linkedin.com/in/shubham-rana-46a02315b/)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubhamrana2000/shubhamrana2000/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/shubhamrana2000/shubhamrana2000/output/github-snake.svg" width="100%" alt="Contribution snake" />
+  <img src="https://raw.githubusercontent.com/shubhamrana2000/shubhamrana2000/output/github-snake.svg" alt="Contribution snake" />
 </picture>
-
-<p align="center"><img src="footer.svg" width="100%" alt="" /></p>
