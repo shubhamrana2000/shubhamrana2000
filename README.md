@@ -1,6 +1,6 @@
 ## Hi, I'm Shubham
 
-I'm a backend developer in New Delhi. During the day I work at Clifford Chance, where I maintain internal Node.js/Express APIs, write a lot of SQL Server (stored procedures, SSIS jobs) and handle L3 production issues.
+I'm a backend developer in New Delhi. In my day job I maintain internal Node.js/Express APIs, write a lot of SQL Server (stored procedures, SSIS jobs) and handle L3 production issues.
 
 In my own time I build small products and run them myself: my own servers, free tiers where I can, and as few paid services as possible. I like knowing exactly how something is wired, from the database to the deploy script.
 
